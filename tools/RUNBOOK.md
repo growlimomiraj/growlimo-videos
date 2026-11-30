@@ -219,3 +219,12 @@ Formula (≈30 s): a real-looking person has a relatable Bluetooth problem (hook
 - `browser_batch` without `tabId` on each item ran on the Flow tab after a `navigate` of the Earth/IG tab — pass `tabId` on every item (or `tabs_select` first).
 - Instagram web was already on @earthmaplivesatellite; /p/ comment box was a TEXTAREA.
 - Remaining places: hoia-baciu, craco, hellfire-club. Add more soon.
+
+## Gotchas learned (2026-11-30 run)
+- Credits were 64 again (< 130) → Earth Map only, night ×1 (24); 40 left after. Bluetooth skipped.
+- Hoia Forest: the forest search lands mid-forest; search `Poiana Rotunda Hoia Baciu` instead → `@46.7688238,23.5076846,514a` (the round clearing). `navigate @…,514a,600d` (camera 1114, ground 514 → `levels_d[0]=600`). 13 ticks/level; L14 came out at 3.06e7 (too far) — `SHOTS.pop()`, scroll **up 4** ticks and re-snap → 2.23e7. 15 levels, scores 0.68–0.92. `target_px [516,1020]`. Clean basemap toggled Exploration → Clean; the "Poiana Rotundă" label then disappeared (L0 peek clean).
+- `earth_capture.js` has no `peekbig`; define it inline: draw `cv` to a 360×640 canvas, `toDataURL('image/jpeg',0.8)` padded with `#` to 110k chars (the result lands in a tool-results .txt; decode the base64).
+- Pegman at 700d: blue photo-sphere dots inside the clearing (~(400,788) in the 800×1422 frame). Screenshots stayed stale after the click (looked like nothing happened) but the URL/peek showed the sphere had opened. It looked straight down at grass: one 350 px drag down tilted up to the clearing edge and forest, no people. Full frame (`sv_crop_x 0 / w 1080`).
+- Night prompt with "a forest of strangely twisted crooked trees… and a tall dark shadowy silhouette standing motionless between the twisted trees at the edge of the clearing" passed; figure in view 2.5–5.0 s (clearest 3.5–4.5). night = skA 0–8.04 + skA 2.8–4.7. Final 31.0 s, -14.3 LUFS, 44.0 MB. Config saved as `tools/horror/config_hoia-baciu_2026-11-30.json`.
+- Instagram web was already on @earthmaplivesatellite (post page shows View insights/Boost); /p/ comment box was a TEXTAREA.
+- Added 4 places (pendle-hill, monte-cristo, bachelors-grove, leap-castle). Remaining: craco, hellfire-club + those 4.

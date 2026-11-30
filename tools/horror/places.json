@@ -176,6 +176,38 @@
    "l2": "Legend says the devil once came here to play cards.",
    "pin_sub": "“The Hellfire Club”",
    "night": "a ruined stone hunting lodge on a forested hilltop, black empty window openings, a stone fireplace inside"
+  },
+  {
+   "slug": "pendle-hill",
+   "search": "Pendle Hill, Lancashire, England",
+   "name": "Pendle Hill, England",
+   "l2": "Centuries ago, this hill was famous for its witch trials.",
+   "pin_sub": "“The witches' hill”",
+   "night": "a bleak moorland hillside with a dry stone wall and a lone crooked hawthorn tree, an old stone farm gate"
+  },
+  {
+   "slug": "monte-cristo",
+   "search": "Monte Cristo Homestead, Junee, NSW",
+   "name": "Monte Cristo, Australia",
+   "l2": "Locals call it the most haunted house in Australia.",
+   "pin_sub": "“Australia's most haunted house”",
+   "night": "an old Victorian two-storey brick homestead with an iron-lace verandah, dry grass and a windmill"
+  },
+  {
+   "slug": "bachelors-grove",
+   "search": "Bachelor's Grove Cemetery, Midlothian, Illinois",
+   "name": "Bachelor's Grove, Illinois",
+   "l2": "A tiny forgotten cemetery, hidden deep in the woods.",
+   "pin_sub": "“The cemetery in the woods”",
+   "night": "a tiny overgrown cemetery in dark woods, tilted old gravestones, a rusty chain-link fence and a small pond"
+  },
+  {
+   "slug": "leap-castle",
+   "search": "Leap Castle, County Offaly, Ireland",
+   "name": "Leap Castle, Ireland",
+   "l2": "Legend says this castle has never been empty of ghosts.",
+   "pin_sub": "“Ireland's most haunted castle”",
+   "night": "a tall grey medieval stone tower castle with narrow black windows, ivy and bare trees around it"
   }
  ]
 }
