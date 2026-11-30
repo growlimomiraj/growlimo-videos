@@ -228,3 +228,13 @@ Formula (≈30 s): a real-looking person has a relatable Bluetooth problem (hook
 - Night prompt with "a forest of strangely twisted crooked trees… and a tall dark shadowy silhouette standing motionless between the twisted trees at the edge of the clearing" passed; figure in view 2.5–5.0 s (clearest 3.5–4.5). night = skA 0–8.04 + skA 2.8–4.7. Final 31.0 s, -14.3 LUFS, 44.0 MB. Config saved as `tools/horror/config_hoia-baciu_2026-11-30.json`.
 - Instagram web was already on @earthmaplivesatellite (post page shows View insights/Boost); /p/ comment box was a TEXTAREA.
 - Added 4 places (pendle-hill, monte-cristo, bachelors-grove, leap-castle). Remaining: craco, hellfire-club + those 4.
+
+## Gotchas learned (2026-12-01 run)
+- Credits were 64 again (< 130) → Earth Map only, night ×1 (24); 40 left after. Bluetooth skipped.
+- Craco: the search URL `@40.37952515,16.43793575` lands just west of the ruins. The old town centre is `@40.3785,16.4402`; `navigate @…,390a,450d` → ground snapped to ~357.6 after the first scroll (camera 840 → `levels_d[0]=482.4`). 13 ticks/level → L14 = 2.46e7 (15 levels), scores 0.69–0.96. `target_px [540,960]`. Clean basemap toggled Exploration → Clean (Basemap panel at (212,616)/(212,558), X at (220,362)); L0 peek clean.
+- Earth navigates sat on the "Google Earth" splash (`@0,0,0a,0d`) for ~20 s every time; a tab screenshot then ~20 s more and it loads. A "Make Google Earth yours" banner sits on top but doesn't move the pegman (~(600,1374)).
+- Pegman at 700d draws the official Street View line on the SP road below the town (and photo-sphere dots inside it). A click on the road line at (256,1134) opened a road pano facing north up at the ruins; one drag (450,600)→(350,850) gave heading ~5°, tilt ~97° with the church bell tower in view, no people. `sv_crop_x 349 / w 731`.
+- Night prompt with "a crumbling medieval stone hilltop village, empty arched alleys of abandoned stone houses, a ruined bell tower against the night sky, and a tall dark shadowy silhouette standing motionless in a dark stone archway" passed; the figure is in the archway 2.0–3.5 s (clearest 2.0–3.0). night = skA 0–8.04 + skA 1.0–2.9. Final 31.0 s, -14.1 LUFS, 43.3 MB. Config saved as `tools/horror/config_craco_2026-12-01.json`.
+- The full build takes ~6 min; run it with `nohup … &` and poll, since a foreground Bash call times out at 2 min.
+- Instagram web was already on @earthmaplivesatellite; /p/ comment box was a TEXTAREA.
+- Remaining places: hellfire-club, pendle-hill, monte-cristo, bachelors-grove, leap-castle.

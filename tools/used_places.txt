@@ -18,3 +18,4 @@ hill-of-crosses
 bodie
 kolmanskop
 hoia-baciu
+craco
