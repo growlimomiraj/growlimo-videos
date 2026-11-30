@@ -1,0 +1,101 @@
+{
+ "place": "Craco, Italy",
+ "levels_d": [
+  482.4,
+  1046.37200686,
+  2269.65065654,
+  4921.9705245,
+  10679.56136992,
+  23158.63155414,
+  50238.11190211,
+  109006.28051754,
+  236588.98342084,
+  513231.84900194,
+  1113049.28761348,
+  2413840.44684827,
+  5235282.43787706,
+  11353750.85795403,
+  24625334.45189953
+ ],
+ "target_px": [
+  540,
+  960
+ ],
+ "sv_image": "lv/SV0.png",
+ "sv_crop_x": 349,
+ "sv_crop_w": 731,
+ "night": [
+  {
+   "file": "in/skA.mp4",
+   "t0": 0.0,
+   "t1": 8.04
+  },
+  {
+   "file": "in/skA.mp4",
+   "t0": 1.0,
+   "t1": 2.9
+  }
+ ],
+ "voice": [
+  "bm_george",
+  0.92
+ ],
+ "lines": {
+  "l1": "This is Craco, in Italy.",
+  "l2": "A whole hilltop town, emptied after a landslide.",
+  "l3": "By day, it's just an empty ruin on a hill.",
+  "l4": "But someone opened Street View here at three a.m. and turned around.",
+  "l5": "Explore every street on Earth, if you dare. Earth Map, free on Google Play. Link in bio."
+ },
+ "captions": {
+  "l1": [
+   2,
+   3,
+   5
+  ],
+  "l2": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "l3": [
+   2,
+   4,
+   7,
+   10
+  ],
+  "l4": [
+   3,
+   6,
+   9,
+   12
+  ]
+ },
+ "display": {
+  "three": "3"
+ },
+ "highlight": [
+  "craco",
+  "italy",
+  "hilltop",
+  "town",
+  "landslide",
+  "empty",
+  "ruin",
+  "hill",
+  "view",
+  "3",
+  "a.m",
+  "around"
+ ],
+ "texts": {
+  "hook": "Never open this street<br>at <b>3 AM</b> 😨",
+  "pin": "📍 Craco, Italy",
+  "pin_sub": "“The ghost town on the hill”",
+  "chip": "STREET VIEW · 03:07 AM",
+  "end1": "Explore every street on Earth…",
+  "end2": "if you dare.",
+  "end3": "Earth Map · Live Satellite View"
+ }
+}
