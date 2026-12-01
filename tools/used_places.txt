@@ -19,3 +19,4 @@ bodie
 kolmanskop
 hoia-baciu
 craco
+hellfire-club

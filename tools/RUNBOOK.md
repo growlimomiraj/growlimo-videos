@@ -238,3 +238,13 @@ Formula (≈30 s): a real-looking person has a relatable Bluetooth problem (hook
 - The full build takes ~6 min; run it with `nohup … &` and poll, since a foreground Bash call times out at 2 min.
 - Instagram web was already on @earthmaplivesatellite; /p/ comment box was a TEXTAREA.
 - Remaining places: hellfire-club, pendle-hill, monte-cristo, bachelors-grove, leap-castle.
+
+## Gotchas learned (2026-12-02 run)
+- Credits were **50** at the start (not 64; the panel now says "Credits refresh daily at 23:56"). < 130 → Earth Map only, night ×1 (24); 26 left after. Bluetooth skipped. In the narrow 800×600 Flow layout there is no `PRO` chip; click the avatar (~(752,29)) and read "NN Google Flow credits" from the body text.
+- Flow prompt box: the coordinate click hit the header; use `find "What do you want to create"` → click the **textbox** ref, confirm `isContentEditable`, type, then click the `arrow_forward` ref.
+- Hellfire Club: search URL gave `@53.25170495,-6.3303263,385a`; `navigate @…,385a,450d` → Earth reported `828.99a,9.99d` (camera ~839, ground ~385.3 → `levels_d[0]=453.7`). The lodge sits off centre at `target_px [660,795]`. 13 ticks/level; L4 only reached 7.6e3 (a dropped tick, harmless) → L14 = 1.76e7, then one 7-tick level → L15 = 2.32e7 (16 levels), scores 0.72–0.98. Clean basemap toggled Exploration → Clean; L0 peek clean. The 3 downloads (mosaic, SV jpg, Flow mp4) all kept their real filenames this time.
+- Pegman at 700d draws Trekker lines around the lodge. The pano north of it (`@53.25226,-6.32997`) had a person in hi-vis standing in front of the lodge — skipped. The pano on the small loop south-east of it (click ~(546,726) at 450d in the 800×1422 frame, `@53.25167,-6.32991`) faced the ruin close-up at heading ~344°, no people. Each 600 px left drag = ~+26° heading (drag left→right turns the other way). `sv_crop_x 120 / w 731`.
+- The pin_sub "“Where the devil played cards”" (30 chars) ran off the right edge because the pin sits right of centre; "“The devil's card game”" fits. pin_sub lives in `timings.json`, so rerun `timeline.py` before `finish.sh` after editing texts.
+- Night prompt with "a ruined stone hunting lodge on a forested hilltop, black empty window openings, a stone fireplace inside, dark pine trees all around, and a tall dark shadowy silhouette standing motionless in one of the dark empty window openings" passed; figure in the window 3.0–5.0 s. night = skA 0–8.04 + skA 2.9–4.8. Final 31.0 s, -14.2 LUFS, 45.1 MB. Config saved as `tools/horror/config_hellfire-club_2026-12-02.json`.
+- Instagram web was already on @earthmaplivesatellite; /p/ comment box was a TEXTAREA.
+- Remaining places: pendle-hill, monte-cristo, bachelors-grove, leap-castle. Add more soon.
