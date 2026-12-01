@@ -1,0 +1,102 @@
+{
+ "place": "Hellfire Club, Dublin",
+ "levels_d": [
+  453.7,
+  984.00155053,
+  2134.51431244,
+  4630.12486851,
+  7635.58679882,
+  16566.00557581,
+  35931.70791744,
+  77933.64764929,
+  169096.37183094,
+  366740.97179342,
+  795533.98271441,
+  1726229.64987069,
+  3742555.06403804,
+  8119013.09463501,
+  17607179.12971258,
+  23159397.4814558
+ ],
+ "target_px": [
+  660,
+  795
+ ],
+ "sv_image": "lv/SV0.png",
+ "sv_crop_x": 120,
+ "sv_crop_w": 731,
+ "night": [
+  {
+   "file": "in/skA.mp4",
+   "t0": 0.0,
+   "t1": 8.04
+  },
+  {
+   "file": "in/skA.mp4",
+   "t0": 2.9,
+   "t1": 4.8
+  }
+ ],
+ "voice": [
+  "bm_george",
+  0.92
+ ],
+ "lines": {
+  "l1": "This is the Hellfire Club, in Dublin.",
+  "l2": "Legend says the devil once came here to play cards.",
+  "l3": "By day, it's just an empty ruin on a hill.",
+  "l4": "But someone opened Street View here at three a.m. and turned around.",
+  "l5": "Explore every street on Earth, if you dare. Earth Map, free on Google Play. Link in bio."
+ },
+ "captions": {
+  "l1": [
+   2,
+   5,
+   7
+  ],
+  "l2": [
+   2,
+   4,
+   7,
+   10
+  ],
+  "l3": [
+   2,
+   4,
+   7,
+   10
+  ],
+  "l4": [
+   3,
+   6,
+   9,
+   12
+  ]
+ },
+ "display": {
+  "three": "3"
+ },
+ "highlight": [
+  "hellfire",
+  "club",
+  "dublin",
+  "devil",
+  "cards",
+  "empty",
+  "ruin",
+  "hill",
+  "view",
+  "3",
+  "a.m",
+  "around"
+ ],
+ "texts": {
+  "hook": "Never open this street<br>at <b>3 AM</b> 😨",
+  "pin": "📍 Hellfire Club, Dublin",
+  "pin_sub": "“The devil's card game”",
+  "chip": "STREET VIEW · 03:07 AM",
+  "end1": "Explore every street on Earth…",
+  "end2": "if you dare.",
+  "end3": "Earth Map · Live Satellite View"
+ }
+}
