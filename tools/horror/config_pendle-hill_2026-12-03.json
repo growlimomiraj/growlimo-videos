@@ -1,0 +1,100 @@
+{
+ "place": "Pendle Hill, England",
+ "levels_d": [
+  450,
+  975.76812556,
+  2116.08218749,
+  4590.54605816,
+  9957.87174388,
+  21598.23249672,
+  46848.9698462,
+  101609.11222687,
+  220515.79516713,
+  478270.92129797,
+  1037655.0682354,
+  2250589.07248378,
+  4882312.44601429,
+  10587305.09619355,
+  22960751.51426554
+ ],
+ "target_px": [
+  525,
+  981
+ ],
+ "sv_image": "lv/SV0.png",
+ "sv_crop_x": 0,
+ "sv_crop_w": 1080,
+ "night": [
+  {
+   "file": "in/skA.mp4",
+   "t0": 0.0,
+   "t1": 8.04
+  },
+  {
+   "file": "in/skA.mp4",
+   "t0": 2.8,
+   "t1": 4.7
+  }
+ ],
+ "voice": [
+  "bm_george",
+  0.92
+ ],
+ "lines": {
+  "l1": "This is Pendle Hill, in England.",
+  "l2": "Centuries ago, this hill was famous for its witch trials.",
+  "l3": "By day, it's just an empty hilltop moor.",
+  "l4": "But someone opened Street View here at three a.m. and turned around.",
+  "l5": "Explore every street on Earth, if you dare. Earth Map, free on Google Play. Link in bio."
+ },
+ "captions": {
+  "l1": [
+   2,
+   4,
+   6
+  ],
+  "l2": [
+   2,
+   5,
+   7,
+   10
+  ],
+  "l3": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "l4": [
+   3,
+   6,
+   9,
+   12
+  ]
+ },
+ "display": {
+  "three": "3"
+ },
+ "highlight": [
+  "pendle",
+  "hill",
+  "england",
+  "witch",
+  "trials",
+  "empty",
+  "moor",
+  "view",
+  "3",
+  "a.m",
+  "around"
+ ],
+ "texts": {
+  "hook": "Never open this street<br>at <b>3 AM</b> 😨",
+  "pin": "📍 Pendle Hill, England",
+  "pin_sub": "“The witches' hill”",
+  "chip": "STREET VIEW · 03:07 AM",
+  "end1": "Explore every street on Earth…",
+  "end2": "if you dare.",
+  "end3": "Earth Map · Live Satellite View"
+ }
+}
